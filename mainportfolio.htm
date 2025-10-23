@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prathvir - portfolio</title>
+  <!-- Google Font Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: rgb(119, 34, 153);
+      color: rgb(249, 248, 248);
+      font-family: 'Poppins', sans-serif;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      height: 100px;
+      background-color: rgb(186, 93, 189);
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+    }
+
+    nav ul li {
+      list-style: none;
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+    }
+
+    nav ul li a:hover {
+      color: rgb(251, 251, 250);
+      font-size: 1.07rem;
+    }
+
+    main hr {
+      border: 0;
+      background-color: rgb(227, 187, 236);
+      height: 1.2px;
+      margin: 30px 84px;
+    }
+
+    .left {
+      font-size: 1.5rem;
+    }
+
+    .firstsection {
+      display: flex;
+      justify-content: space-around;
+      margin: 100px 50px;
+      align-items: center;
+    }
+
+    .firstsection>div {
+      width: 45%;
+    }
+
+    .leftsection {
+      font-size: 2rem;
+    }
+
+    .leftsection .btn {
+      padding: 12px;
+      background-color: rgb(150, 71, 182);
+      color: white;
+      border: 2px solid rgb(237, 161, 229);
+      border-radius: 3px;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    .leftsection .buttons {
+      padding: 30px 0px;
+    }
+
+    .rightsection img {
+      background-color: rgb(100, 89, 84);
+      width: 250px;
+      max-width: 100%;
+      margin: 20px auto;
+      display: block;
+    }
+
+    .purple {
+      color: rgb(238, 189, 230);
+    }
+
+    #element {
+      color: rgb(238, 189, 230);
+    }
+
+    .secondsection {
+      max-width: 80vw;
+      margin: auto;
+      height: auto;
+      padding-bottom: 100px; /* ✅ Added spacing so footer doesn't overlap */
+    }
+
+    .secondsection h1 {
+      font-size: 1.5rem;
+    }
+
+    .text-grey {
+      color: rgb(199, 158, 196);
+    }
+
+    .secondsection .box {
+      background: rgb(119, 34, 153);
+      width: 80vw;
+      height: 3px;
+      margin: 30px auto;
+      display: flex;
+      justify-content: space-around;
+    }
+
+    .secondsection .vertical {
+      height: 95px;
+      width: 1px;
+      background-color: white;
+      margin: 0 50px;
+    }
+
+    .vertical-title {
+      position: relative;
+      top: 0px;
+      width: 150px;
+      margin: 20px;
+    }
+
+    .vertical-desc {
+      top: 0px;
+      color: white;
+      width: 250px;
+      font-size: 13px;
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    .image-top {
+      width: 23px;
+      position: relative;
+      top: -32px;
+      left: -9px;
+    }
+
+    .footer {
+      display: flex;
+      padding: 23px 50px;
+      justify-content: space-evenly;
+    }
+
+    footer {
+      background-color: rgb(186, 93, 189);
+      margin-top: 50px; /* ✅ Push footer below content */
+    }
+
+    .footer h3 {
+      margin: 0px;
+      height: 50px;
+      font-size: 20px;
+    }
+
+    .footer ul {
+      padding: 0px 20px;
+      list-style: none;
+    }
+
+    footer .footer-right {
+      text-align: center;
+      color: rgb(248, 248, 248);
+      font-size: 14px;
+      padding: 10px;
+    }
+
+    /* ✅ Mobile Styles ONLY (<768px) */
+    @media screen and (max-width:768px) {
+      nav {
+        flex-direction: column;
+        height: auto;
+      }
+
+      nav ul {
+        flex-wrap: wrap;
+        margin-top: 10px;
+      }
+
+      .firstsection {
+        flex-direction: column-reverse;
+        margin: 20px;
+        text-align: center;
+      }
+
+      .firstsection>div {
+        width: 100%;
+        max-width: 500px;
+      }
+
+      .secondsection .box {
+        flex-direction: column;
+        height: auto;
+      }
+
+      .secondsection .vertical {
+        margin: 20px auto;
+        height: auto;
+      }
+
+      .vertical-title,
+      .vertical-desc {
+        left: 0;
+        text-align: center;
+        top: 0px;
+        width: 250px;
+        font-size: 13px;
+      }
+
+      .footer {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="left">PRATHVIR'S-PORTFOLIO</div>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="achievements.html">Achievements</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact Me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="firstsection">
+      <div class="leftsection">
+        Hi,My Name is <span class="purple"><br> R S PRATHVIR</span>
+        <div>and I am Passionate Web Developer </div>
+        <span id="element"></span>
+        <div class="buttons">
+          <button class="btn">Download Resume </button>
+          <button class="btn">Github </button>
+        </div>
+      </div>
+      <div class="rightsection">
+        <img src="Daco_4184671.png" alt="developer">
+      </div>
+    </section>
+    <hr>
+    <section class="secondsection">
+      <span class="text-grey">What I Have Done So Far</span>
+      <h1>Work Experience</h1>
+      <div class="box">
+        <img class="image-top" src="developer.png" alt=".">
+        <div class="vertical">
+          <div class="vertical-title">HTML (2024-2025)</div>
+          <div class="vertical-desc"> Lorem ipsum dolor sit amet consectetur adipisicing elit.</div>
+        </div>
+        <div class="vertical">
+          <div class="vertical-title">CSS (2024-2025)</div>
+          <div class="vertical-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit.</div>
+        </div>
+        <div class="vertical">
+          <div class="vertical-title">JS (2024-2025)</div>
+          <div class="vertical-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit.</div>
+        </div>
+        <div class="vertical">
+          <div class="vertical-title">C (2024-2025)</div>
+          <div class="vertical-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit.</div>
+        </div>
+        <div class="vertical">
+          <div class="vertical-title">C++ (2024-2025)</div>
+          <div class="vertical-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer">
+      <div class="footer-first">
+        <h3>PRATHVIR'S DEVELOPER PORTFOLIO</h3>
+      </div>
+      <div class="footer-second">
+        <ul>
+          <li>Home</li>
+          <li>About</li>
+          <li>Services</li>
+          <li>Contact</li>
+        </ul>
+      </div>
+      <div class="footer-third">
+        <ul>
+          <li>Home</li>
+          <li>About</li>
+          <li>Services</li>
+          <li>Contact</li>
+        </ul>
+      </div>
+      <div class="footer-fourth">
+        <ul>
+          <li>Home</li>
+          <li>About</li>
+          <li>Services</li>
+          <li>Contact</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-right">
+      copyright &#169; prathvirportfolio.com | All rights reserved
+    </div>
+  </footer>
+  <script src="http://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+  <script>
+    var typed = new Typed('#element', {
+      strings: ['WEB DEVELOPER', 'HTML', 'CSS', 'JS'],
+      typeSpeed: 60,
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Me</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    margin: 0;
+    display: flex;
+    justify-content: center; /* Center horizontally */
+    align-items: center;     /* Center vertically */
+    height: 100vh;
+    flex-direction: column;
+  }
+
+  .contact-form {
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Small, consistent gaps between input fields */
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .contact-form textarea {
+    resize: vertical;
+    min-height: 100px;
+  }
+
+  .contact-form button {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+  }
+
+  .contact-form button:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+  }
+
+  .social-links {
+    margin-top: 40px; /* visually separated from form */
+    text-align: center;
+  }
+
+  .social-links a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+  }
+
+  .social-links a:hover {
+    color: #4CAF50;
+  }
+</style>
+</head>
+<body>
+
+<form class="contact-form">
+  <input type="text" name="name" placeholder="Name" value="RS Prathvir" required>
+  <input type="email" name="email" placeholder="Email" value="prithvirravi@gmail.com" required>
+  <input type="tel" name="phone" placeholder="Phone Number" value="7204763287" required>
+  <textarea name="message" placeholder="Message" required></textarea>
+  <button type="submit">Submit</button>
+</form>
+
+<div class="social-links">
+  <a href="#">LinkedIn</a> |
+  <a href="#">GitHub</a> |
+  <a href="#">Twitter</a>
+</div>
+
+</body>
+</html>

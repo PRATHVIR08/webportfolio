@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - The Story Behind You</title>
+    <link rel="stylesheet" href="style.css">
+    <style>/* General Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+.about-section {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+/* Story Section */
+.story-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background: #fff;
+    padding: 40px;
+    border-radius: 16px;
+    position: relative;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.profile-image {
+    position: relative;
+    flex: 1;
+}
+
+.profile-image img {
+    width: 100%;
+    max-width: 320px;
+    border-radius: 16px;
+    display: block;
+}
+
+/* Decorative Mark */
+.decorative-mark {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    width: 24px;
+    height: 24px;
+    background-color: #ff6363;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+/* Story Text */
+.story-text {
+    flex: 2;
+}
+
+.story-text h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.story-text p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Skills Section */
+.skills-section {
+    margin-top: 60px;
+    text-align: center;
+}
+
+.skills-section h3 {
+    font-size: 24px;
+    margin-bottom: 30px;
+    color: #222;
+}
+
+/* Skills Grid */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skill-tile {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    font-weight: 500;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.skill-tile:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .story-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+<body>
+    <section class="about-section">
+        <div class="story-container">
+            <div class="profile-image">
+                <img src="your-image.jpg" alt="Your Profile Image">
+                <div class="decorative-mark"></div>
+            </div>
+            <div class="story-text">
+                <h2>The Story Behind You</h2>
+                <p>
+                    Hi! I’m PRATHVIR, a passionate individual driven by creativity, technology,
+                    and design. My journey began with curiosity and has grown into a mission to
+                    bring meaningful ideas to life. Every project I work on reflects my values:
+                    precision, empathy, and innovation.
+                </p>
+            </div>
+        </div>
+
+        <div class="skills-section">
+            <h3>My Skills</h3>
+            <div class="skills-grid">
+                <div class="skill-tile">HTML</div>
+                <div class="skill-tile">CSS</div>
+                <div class="skill-tile">JavaScript</div>
+                <div class="skill-tile">React</div>
+                <div class="skill-tile">Python</div>
+                <div class="skill-tile">Cybersecurity</div>
+                <div class="skill-tile">UI/UX</div>
+                <div class="skill-tile">C Programming</div>
+                <div class="skill-tile">Networking</div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
